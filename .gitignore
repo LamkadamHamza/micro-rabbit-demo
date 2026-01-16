@@ -1,0 +1,17 @@
+# Java / Maven
+target/
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# Node / Angular (plus tard)
+node_modules/
+dist/
+
+# OS
+.DS_Store
+
+# Env / secrets
+.env
